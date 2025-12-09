@@ -1,0 +1,143 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+ENV/
+env.bak/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# FastAPI / Uvicorn
+# -----------------------------
+# Uvicorn generated logs
+*.log
+logs/
+*.pid
+
+# Auto reload cache
+*.reload
+
+# -----------------------------
+# AI / ML models (VERY HEAVY)
+# -----------------------------
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.h5
+*.keras
+*.pb
+*.pkl
+*.joblib
+*.npy
+*.npz
+model/
+models/
+trained_models/
+checkpoints/
+
+# YOLO models
+yolov*/ 
+*.engine
+
+# Face recognition embeddings
+embeddings/
+*.pickle
+*.pkl
+
+# -----------------------------
+# Temporary files
+# -----------------------------
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Uploaded files
+uploads/
+media/
+staticfiles/
+
+# Caches
+.cache/
+*.cache
+__cache__/
+
+# -----------------------------
+# Video / Image temp storage
+# -----------------------------
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.webp
+frames/
+snapshots/
+
+# -----------------------------
+# Python dependency folders
+# -----------------------------
+site/
+site-packages/
+/backend/venv/
+backend/venv/
+
+# -----------------------------
+# Environment files
+# -----------------------------
+.env
+.env.local
+.env.*.local
+
+# -----------------------------
+# Local DB Files
+# -----------------------------
+*.db
+*.sqlite3
+*.sqlite
+database/
+db/
+
+# -----------------------------
+# PyTest / Tests
+# -----------------------------
+htmlcov/
+.coverage
+.cache/
+.pytest_cache/
+.junit/
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.bak
+*.old
+*.orig
+*.log
+*.out
